@@ -12,14 +12,14 @@ services:
     environment:
       - MYSQL_HOST=34.121.58.181
       - MYSQL_USER=comics
-      - MYSQL_PASSWORD=Mycom1c
-      - MYSQL_DATABASE=comics-mysql
+      - MYSQL_PASSWORD=Mycom1cs
+      - MYSQL_DATABASE=comics
   db:
     image: mysql:8.0
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: Mycom1c
-      MYSQL_DATABASE: comics-mysql
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: pops_comics
     ports:
       - "3306:3306"
     volumes:
