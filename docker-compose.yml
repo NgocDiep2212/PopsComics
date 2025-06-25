@@ -10,16 +10,16 @@ services:
     depends_on:
       - db
     environment:
-      - MYSQL_HOST=db
-      - MYSQL_USER=root
-      - MYSQL_PASSWORD=secret
-      - MYSQL_DATABASE=pops_comics
+      - MYSQL_HOST=34.121.58.181
+      - MYSQL_USER=comics
+      - MYSQL_PASSWORD=Mycom1c
+      - MYSQL_DATABASE=comics-mysql
   db:
     image: mysql:8.0
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: secret
-      MYSQL_DATABASE: pops_comics
+      MYSQL_ROOT_PASSWORD: Mycom1c
+      MYSQL_DATABASE: comics-mysql
     ports:
       - "3306:3306"
     volumes:
